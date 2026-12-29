@@ -145,11 +145,31 @@ footer a:hover {
         display: none;
     }
 
-    main div img {
+    main {
+        display: grid;
+        grid-template-columns: auto 90vw auto;
+    }
+
+    main img#alee {
         width: 50%;
+    }
+
+    main div#imagens {
+        display: flex;
+        flex-flow: column wrap;
+        align-items: center;
+    }
+
+    main div#imagens img {
+        width: 60%;
     }
 
     main iframe {
         width: 70vw;
     }
+
+    div#caixa {
+        grid-column: 2;
+    }
+
 }

@@ -128,6 +128,11 @@ footer a:hover {
         display: none;
     }
 
+    main {
+        display: grid;
+        grid-template-columns: auto 90vw auto;
+    }
+
     main div img {
         width: 50%;
     }
@@ -135,4 +140,9 @@ footer a:hover {
     main iframe {
         width: 70vw;
     }
+
+    div#caixa {
+        grid-column: 2;
+    }
+
 }
