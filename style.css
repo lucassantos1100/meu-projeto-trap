@@ -73,7 +73,7 @@ section.historia p {
 }
 
 section.historia iframe {
-    background-color: rgb(64, 255, 64);
+    background-color: black;
     padding: 7px;
     border-radius: 10px;
     display: block;
@@ -129,7 +129,7 @@ footer a {
 }
 
 footer a:hover {
-    color: rgb(64, 255, 64);;
+    color: rgb(64, 255, 64);
 }
 
 @media screen and (max-width: 768px) {

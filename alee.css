@@ -30,11 +30,19 @@ header h1 {
     font-size: 2.0em;
 }
 
-header  a {
+header a {
     color: white;
     text-decoration: none;
     margin: 0px 20px;
     font-weight: bold;
+}
+
+header a#spotify {
+    font-size: 2.7em;
+}
+
+article {
+    line-height: 2em;
 }
 
 main {
@@ -42,65 +50,58 @@ main {
     grid-template-columns: auto 50vw auto;
 }
 
-section.historia h2 {
-    margin: 30px 0px;
-    text-align: center;
-    font-size: 1.8em;
+main div {
+    grid-column: 2;
 }
 
-section.historia h3 {
-    text-indent: 15px;
-    margin: 50px 0px;
-    font-size: 1.4em;
+main div img {
+    display: block;
+    margin: auto;
+    width: 20%;
+    height: 20%;
+    margin-top: 20px;
 }
 
-section.historia h4 {
-    text-align: center;
-    margin: 15px 0px;
-    font-size: 1.3em;
-}
-
-section.historia h5 {
-    font-size: 1.2em;
+main div img#alee {
+    background-color: black;
+    padding: 10px;
     margin-top: 40px;
-    margin-bottom: 30px;
 }
 
-section.historia p {
-    margin-top: 15px;
-    margin-bottom: 30px;
-    text-indent: 15px;
+main div#imagens {    
+    display: flex;
+    justify-content: center;
+    
 }
 
-section.historia iframe {
+main div#imagens img {
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 50px;
+}
+
+main h1 {
+    font-size: 2em;
+    padding: 30px;
+    margin-bottom: -35px;
+    text-align: center;
+    color: black;
+    text-shadow: 0px 0px 3px red;
+}
+
+main p {
+    font-size: 1.2em;
+    margin: 50px;
+    text-indent: 30px;
+}
+
+main iframe {
+    background-color: black;
+    padding: 10px;
     border-radius: 10px;
     display: block;
     margin: auto;
-}
-
-section.historia img {
-    display: block;
-    margin: auto;
-    height: 50vh;
-}
-
-section.historia a {
-    display: flex;
-    flex-flow: column nowrap;
-    text-decoration: none;
-    align-items: center;
-    color: purple;
-    font-weight: bold;
-    margin: 15px 0px;
-}
-
-section.historia a:hover {
-    color: rgb(224, 2, 224);
-}
-
-div#caixa-historia {
-    grid-column: 2;
-    padding: 20px;
 }
 
 footer {
@@ -127,7 +128,7 @@ footer a {
 }
 
 footer a:hover {
-    color: rgb(64, 255, 64);;
+    color: red;
 }
 
 @media screen and (max-width: 768px) {
@@ -138,28 +139,17 @@ footer a:hover {
         justify-content: space-between;
     }
 
-    main {
-        display: grid;
-        grid-template-columns: auto 90vw auto;
-    }
-    
     header > menu > a {
         margin: 0px;
         font-weight: normal;
         display: none;
     }
 
-    section.historia iframe {
-        width: 100%;
-    }
-    
-    section.historia img {
-        height: 300px;
-        border-radius: 20px;
+    main div img {
+        width: 50%;
     }
 
-    div#caixa-historia {
-        grid-column: 2;
+    main iframe {
+        width: 70vw;
     }
-    
 }

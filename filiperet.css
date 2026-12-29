@@ -45,6 +45,15 @@ article {
     line-height: 2em;
 }
 
+main {
+    display: grid;
+    grid-template-columns: auto 50vw auto;
+}
+
+main div {
+    grid-column: 2;
+}
+
 main div img {
     background-color: black;
     padding: 10px;
@@ -52,7 +61,7 @@ main div img {
     margin: auto;
     width: 20%;
     height: 20%;
-    
+    margin-top: 20px;
 }
 
 main h1 {
@@ -78,6 +87,33 @@ main iframe {
     margin: auto;
 }
 
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: center;
+}
+
+footer p {
+    font-size: 1.3em;
+    text-shadow: 2px 2px 4px rgb(126, 116, 116);
+}
+
+footer a {
+    color: white;
+    font-size: 1.3em;
+    margin: 5px;
+    text-decoration: none;
+    transition: color 0.5s;
+}
+
+footer a:hover {
+    color: cyan;
+}
+
 @media screen and (max-width: 768px) {
 
     header {
@@ -97,6 +133,6 @@ main iframe {
     }
 
     main iframe {
-        width: 90vw;
+        width: 70vw;
     }
 }
