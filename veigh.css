@@ -96,7 +96,7 @@ main h1 {
 main p {
     font-size: 1.2em;
     margin: 50px;
-    text-indent: 30px;
+    text-indent: 15px;
 }
 
 main a {
@@ -108,6 +108,10 @@ main a {
     font-size: 1.1em;
     margin-top: -30px;
     margin-bottom: 50px;
+}
+
+main a:hover {
+    color: #376096;
 }
 
 footer {
@@ -160,18 +164,18 @@ footer a:hover {
         grid-column: 2;
     }
 
-    main div img {
+    main div img#veigh {
         width: 50%;
     }
 
     main div img#dosprediosdlx {
-        width: 80%;
+        width: 90%;
     }
 
     main div img#novobalanco {
         background-color: black;
         padding: 5px;
-        width: 80%;
+        width: 100%;
         border-radius: 10px;
     }
 
