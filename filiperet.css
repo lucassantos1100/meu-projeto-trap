@@ -130,7 +130,7 @@ footer a:hover {
 
     main {
         display: grid;
-        grid-template-columns: auto 90vw auto;
+        grid-template-columns: auto 97vw auto;
     }
 
     main div img {

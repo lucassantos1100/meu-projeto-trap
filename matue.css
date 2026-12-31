@@ -157,11 +157,15 @@ footer a:hover {
 
     main {
         display: grid;
-        grid-template-columns: auto 90vw auto;
+        grid-template-columns: auto 97vw auto;
     }
 
-    main div img {
-        height: 40vh;
+    main div img#matue {
+        width: 70vw;
+    }
+
+    main div img#tres {
+        width: 70vw;
     }
 
     main iframe {

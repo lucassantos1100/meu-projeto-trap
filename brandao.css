@@ -1,0 +1,185 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+body {
+    line-height: 1.8em;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+header {
+    background-color: rgb(64, 255, 64);
+    padding: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header > a {
+    font-size: 2em;
+}
+
+header h1 {
+    color: white;
+    font-size: 2.0em;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin: 0px 20px;
+    font-weight: bold;
+}
+
+header a#spotify {
+    font-size: 2.7em;
+}
+
+article {
+    line-height: 2em;
+}
+
+main {
+    display: grid;
+    grid-template-columns: auto 50vw auto;
+}
+
+main div {
+    grid-column: 2;
+}
+
+main div img {
+    background-color: black;
+    padding: 10px;
+    display: block;
+    margin: auto;
+    width: 20%;
+    height: 20%;
+    margin-top: 20px;
+}
+
+main h1 {
+    font-size: 2em;
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+    color: black;
+    text-shadow: 0px 0px 1px #E43642;
+}
+
+main p {
+    font-size: 1.2em;
+    margin: 50px;
+    text-indent: 15px;
+}
+
+main img#brandao {
+    width: 30%;
+}
+
+main img#ceo {
+    margin-bottom: 50px;
+    width: 20vw;
+}
+
+main iframe {
+    background-color: black;
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+
+main img#issoetrap {
+    margin-bottom: 50px;
+    width: 50%;
+}
+
+main a {
+    color: #E43642;
+    display: flex;
+    flex-flow: column nowrap;
+    text-decoration: none;
+    align-items: center;
+    margin-top: -20px;
+    margin-bottom: 50px;
+}
+
+main a:hover {
+    color: #E43642;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: center;
+}
+
+footer p {
+    font-size: 1.3em;
+    text-shadow: 2px 2px 4px rgb(126, 116, 116);
+}
+
+footer a {
+    color: white;
+    font-size: 1.3em;
+    margin: 5px;
+    text-decoration: none;
+    transition: color 0.5s;
+}
+
+footer a:hover {
+    color: cyan;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+    }
+
+    header > menu > a {
+        margin: 0px;
+        font-weight: normal;
+        display: none;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: auto 97vw auto;
+    }
+
+    main div img#brandao {
+        width: 50vw;
+        
+    }
+
+    main div img#ceo {
+        width: 80vw;
+    }
+
+    main div img#issoetrap {
+        width: 80vw;
+    }
+
+    main iframe {
+        width: 70vw;
+    }
+
+    div#caixa {
+        grid-column: 2;
+    }
+
+}
